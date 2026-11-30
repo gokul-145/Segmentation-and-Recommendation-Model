@@ -1,0 +1,4 @@
+RiskTier,customers,churned,churn_rate,monthly_revenue
+High,6,6,1.0,329.94
+Medium,1,1,1.0,79.99
+Low,8,0,0.0,859.92

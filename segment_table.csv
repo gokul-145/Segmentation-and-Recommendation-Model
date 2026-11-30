@@ -1,0 +1,5 @@
+Segment,customers,churned,churn_rate,avg_tenure,avg_tickets,monthly_revenue
+"A. Monthly, first 6 months",4,4,1.0,3.75,5.0,199.96
+"B. Monthly, 7+ months",3,3,1.0,11.33,3.33,209.97
+C. One-year contract,4,0,0.0,19.75,1.5,259.96
+D. Two-year contract,4,0,0.0,38.5,0.5,599.96

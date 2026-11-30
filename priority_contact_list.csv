@@ -1,0 +1,16 @@
+CustomerID,Segment,ContractType,TenureMonths,SupportTickets,SubscriptionType,MonthlyCharges,RiskScore,RiskTier,Churn
+CUST-1003,"A. Monthly, first 6 months",Month-to-Month,6,5,Basic,49.99,10,High,Yes
+CUST-1007,"A. Monthly, first 6 months",Month-to-Month,3,6,Basic,49.99,10,High,Yes
+CUST-1014,"A. Monthly, first 6 months",Month-to-Month,2,5,Basic,49.99,10,High,Yes
+CUST-1010,"A. Monthly, first 6 months",Month-to-Month,4,4,Basic,49.99,9,High,Yes
+CUST-1001,"B. Monthly, 7+ months",Month-to-Month,12,3,Basic,49.99,8,High,Yes
+CUST-1005,"B. Monthly, 7+ months",Month-to-Month,8,4,Pro,79.99,7,High,Yes
+CUST-1012,"B. Monthly, 7+ months",Month-to-Month,14,3,Pro,79.99,6,Medium,Yes
+CUST-1006,C. One-year contract,One Year,18,2,Basic,49.99,2,Low,No
+CUST-1009,C. One-year contract,One Year,15,2,Pro,79.99,1,Low,No
+CUST-1013,C. One-year contract,One Year,22,1,Basic,49.99,1,Low,No
+CUST-1004,D. Two-year contract,Two Year,36,0,Enterprise,149.99,0,Low,No
+CUST-1008,D. Two-year contract,Two Year,48,1,Enterprise,149.99,0,Low,No
+CUST-1011,D. Two-year contract,Two Year,30,0,Enterprise,149.99,0,Low,No
+CUST-1015,D. Two-year contract,Two Year,40,1,Enterprise,149.99,0,Low,No
+CUST-1002,C. One-year contract,One Year,24,1,Pro,79.99,0,Low,No
